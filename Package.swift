@@ -11,8 +11,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "FedoKit",
-            url: "https://github.com/getfedo/fedo-ios/releases/download/0.5.0/FedoKit.xcframework.zip",
-            checksum: "ef236438b500bf1a1e14aeda31da43e26fc0966a2a345dc5ee80bb4e9cff6b4d"
+            url: "https://github.com/getfedo/fedo-ios/releases/download/0.7.0/FedoKit.xcframework.zip",
+            checksum: "28683e0c6dc11303a0bdf22df5c6c1fa134ccc04f06228d8f93cd828440850c2"
         ),
     ]
 )
